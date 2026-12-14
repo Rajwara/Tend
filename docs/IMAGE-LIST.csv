@@ -1,0 +1,51 @@
+file,width_px,height_px,background,used_on
+hero-scene.png,2560,1500,opaque,Home hero
+hero-lifestyle.png,480,760,opaque,"Home hero, small photo"
+pill-1.png,240,120,opaque,"Home statement, inline"
+pill-2.png,240,120,opaque,"Home statement, inline"
+pill-3.png,240,120,opaque,"Home statement, inline"
+hill-bg.png,2880,1400,opaque,Behind product grid and ingredient cards
+benefit-hand.png,1800,1400,transparent,Benefit section
+benefit-leaves.png,1200,1200,transparent,"Benefit section, behind ring"
+foliage-corner-a.png,1400,900,transparent,"Feature and Contact, top left"
+foliage-corner-b.png,1400,900,transparent,"Feature and Contact, bottom right"
+feature-portrait.png,800,600,opaque,Home feature grid
+feature-bag.png,900,600,transparent,Home feature grid
+quote-1.png,400,400,opaque,Testimonial
+quote-2.png,400,500,opaque,Testimonial
+partner-bg.png,2880,1600,opaque,Partner section
+newsletter-bg.png,2560,1100,opaque,Newsletter band
+about-hero.png,2560,1400,opaque,About hero
+shop-mound.png,1800,900,transparent,Shop hero
+product-hero-bg.png,2560,1100,opaque,Product page hero
+blog-hero.png,2560,1400,opaque,Blog hero
+product-01.png,1000,1200,transparent,Products: Daily Greens (the travelling jar)
+product-02.png,1000,1200,transparent,Products: Root Balance
+product-03.png,1000,1200,transparent,Products: Clear Focus
+product-04.png,1000,1200,transparent,Products: Night Calm
+product-05.png,1000,1200,transparent,Products: Core Multi
+product-06.png,1000,1200,transparent,Products: Field Tonic
+ingredient-01.png,800,900,transparent,Ingredients: Moringa
+ingredient-02.png,800,900,transparent,Ingredients: Turmeric
+ingredient-03.png,800,900,transparent,Ingredients: Ginger
+ingredient-04.png,800,900,transparent,Ingredients: Spirulina
+ingredient-05.png,800,900,transparent,Ingredients: Nettle leaf
+ingredient-06.png,800,900,transparent,Ingredients: Ashwagandha
+scoop-01.png,600,800,transparent,More section: Daily Greens
+scoop-02.png,600,800,transparent,More section: Root Balance
+scoop-03.png,600,800,transparent,More section: Clear Focus
+scoop-04.png,600,800,transparent,More section: Night Calm
+logo-01.png,400,400,transparent,Partner circle
+logo-02.png,400,400,transparent,Partner circle
+logo-03.png,400,400,transparent,Partner circle
+logo-04.png,400,400,transparent,Partner circle
+logo-05.png,400,400,transparent,Partner circle
+blog-01.png,2000,1125,opaque,Blog card and article hero
+blog-02.png,2000,1125,opaque,Blog card and article hero
+blog-03.png,2000,1125,opaque,Blog card and article hero
+blog-04.png,2000,1125,opaque,Blog card and article hero
+blog-05.png,2000,1125,opaque,Blog card and article hero
+blog-06.png,2000,1125,opaque,Blog card and article hero
+avatar-1.png,200,200,opaque,Blog author
+avatar-2.png,200,200,opaque,Blog author
+avatar-3.png,200,200,opaque,Blog author
