@@ -98,9 +98,9 @@ export function MoreScoops({ exclude }: { exclude?: string }) {
         Mo<i>r</i>e...
       </h2>
       <div className="scoops">
-        {list.map((p, i) => (
+        {list.map((p) => (
           <article className="scoop" key={p.slug}>
-            <img src={`/images/scoop-0${i + 1}.png`} alt={`${p.name} serving`} loading="lazy" />
+            <img src={p.scoop} alt={`${p.name} serving`} loading="lazy" />
             <h3>{p.name}</h3>
             <span className="sub">{p.sub}</span>
             <div className="spec">
